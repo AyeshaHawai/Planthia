@@ -1,0 +1,49 @@
+#menuToggle{position:fixed;top:13px;left:12px;z-index:1001;width:40px;height:40px;border-radius:10px;background:#18243A;color:#DDBB7D;font-size:20px;border:1px solid #DDBB7D55}
+.app-container .sidebar{position:fixed;left:0;top:0;bottom:0;height:auto;min-height:0;width:255px;min-width:255px;padding:75px 20px 20px;align-items:stretch;z-index:1000;transform:translateX(-100%);visibility:hidden;transition:.25s}
+body.menu-open .app-container .sidebar{transform:none;visibility:visible;box-shadow:0 0 40px #0006}
+.sidebar .brand-name,.sidebar .workspace-label,.sidebar .nav-link span,.sidebar .sidebar-divider,.sidebar .sidebar-quote,.sidebar .profile-info,.sidebar .profile-menu{display:block}
+.sidebar .category-link{display:flex}
+.sidebar .nav-link{justify-content:flex-start}
+.topbar{padding-left:68px!important}
+.subtask{display:block;background:none;color:inherit;padding:4px 0 4px 38px;font-size:12px;text-align:left}
+.subtask.done{text-decoration:line-through;opacity:.6}
+.extra-card{background:var(--white);border:1px solid var(--border);border-radius:14px;padding:22px;margin:24px 0}
+.extra-card p{font-size:12px;color:var(--muted);margin-bottom:14px}
+.extra-card button{padding:9px 18px;border-radius:9px;background:#18243A;color:#fff;border:1px solid #DDBB7D55;margin-right:8px}
+#weekChart{display:flex;gap:8px;align-items:flex-end;text-align:center;font-size:11px}
+#weekChart div{flex:1}
+#weekChart i{display:block;background:var(--purple);border-radius:5px;margin:4px 0}
+body.dark{--ivory:#10151f;--white:#1a2231;--text:#e8e8ee;--border:#2d384d;--muted:#a3a9b8;color-scheme:dark}
+body.dark :is(.topbar,.icon-button,.notification-btn,.notification-panel,.topbar-date,.search-container input,#sortTasks,.task-card,.empty-state,.calendar-card,.calendar-events,.calendar-day,.quick-stats-card,.focus-container,.focus-mode,#resetTimer,.recently-deleted-section,.deleted-task-item,.task-modal,.task-modal input,.task-modal textarea,.task-modal select,.notification-item){background:#1a2231;color:#e8e8ee;border-color:#2d384d}
+body.dark :is(h1,h2,h3,strong,.breadcrumb strong){color:#f1f1f5}
+body.dark .calendar-day.selected{background:#DDBB7D;color:#18243A}
+/* ===== DARK MODE COLOR FIX ===== */
+body.dark .stat-lavender, body.dark .focus-card{background:#2a2545;color:#cfc4f5}
+body.dark .stat-mint{background:#17352f;color:#a6e3d2}
+body.dark .stat-peach{background:#3b2723;color:#f5c0b0}
+body.dark .stat-champagne{background:#362f1d;color:#ecd59c}
+body.dark .focus-card :is(p,.eyebrow){color:#b9aede}
+body.dark :is(.task-meta span,.calendar-event-item,.focus-sessions,.progress-track){background:#2a3447;color:#e8e8ee}
+body.dark :is(.calendar-day,.calendar-toolbar button){background:#242e42;color:#e8e8ee}
+body.dark .calendar-day.today{background:#4a3f25}
+body.dark .calendar-day.selected{background:#DDBB7D;color:#18243A}
+body.dark :is(.filter-btn.active,.empty-add-btn,.add-task-btn,.save-task-btn,.clear-notifications,.calendar-today-btn,#startTimer,.focus-mode.active){background:#DDBB7D;color:#18243A}
+body.dark :is(.filter-btn:not(.active),.task-description,.section-heading p,.section-heading span,.achievement-row,.footer,.footer>span:first-child,.timer-content p,.focus-sessions p,.modal-header h2,.task-modal label,.delete-message){color:#b8bfcf}
+body.dark .add-task-btn span{color:#18243A}
+body.dark .cancel-btn{background:#2a3447;color:#e8e8ee}
+body.dark .focus-container{background:#1a2231}
+body.dark .section-heading .add-task-btn span{color:#18243A}
+body.dark .section-heading .deleted-count{background:#2a2545;color:#cfc4f5}
+/* ===== POP OUT EFFECT ===== */
+.stat-card,.task-card,.calendar-card,.calendar-events,.extra-card,.focus-card,.quick-stats-card,.recently-deleted-section,.welcome-section,.focus-container,.empty-state{box-shadow:0 10px 24px rgba(24,36,58,.16);border:1px solid rgba(24,36,58,.08);transition:transform .2s,box-shadow .2s}
+.stat-card:hover,.task-card:hover,.extra-card:hover,.focus-card:hover,.quick-stats-card:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(24,36,58,.24)}
+.stat-lavender{background:#d9cdfb}
+.stat-mint{background:#bfeadb}
+.stat-peach{background:#ffd2c2}
+.stat-champagne{background:#fbe5ac}
+.add-task-btn,.calendar-today-btn,#startTimer,.extra-card button{box-shadow:0 6px 14px rgba(24,36,58,.3)}
+body.dark :is(.stat-card,.task-card,.calendar-card,.calendar-events,.extra-card,.focus-card,.quick-stats-card,.recently-deleted-section,.welcome-section,.focus-container,.empty-state){border-color:#4a5775;box-shadow:0 10px 26px rgba(0,0,0,.6)}
+body.dark .stat-lavender{background:#3d3270}
+body.dark .stat-mint{background:#1b5246}
+body.dark .stat-peach{background:#63352c}
+body.dark .stat-champagne{background:#5a4a1f}
